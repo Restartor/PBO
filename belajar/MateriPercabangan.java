@@ -1,4 +1,4 @@
-
+package belajar;
 
 
 import java.util.Scanner;

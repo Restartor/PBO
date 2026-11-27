@@ -1,40 +1,220 @@
-# Materi Java Dasar
+# ☕ Java Kuliah Pack — VS Code Snippets
 
-Setiap file adalah contoh program mandiri. Nama file menunjukkan urutan materi:
+Kumpulan **Java snippets untuk VS Code** yang dibuat untuk membantu coding tugas, praktikum, dan latihan dasar Java.
 
-1. `MateriPrintDanVariabel.java` - print, variabel, dan tipe data
-2. `MateriInputDanOperator.java` - Scanner dan operator aritmatika
-3. `MateriPercabangan.java` - if, else if, else, dan switch
-4. `MateriPerulangan.java` - for, while, do while, break, dan continue
-5. `MateriArrayDanString.java` - array, foreach, dan String
-6. `MateriMethod.java` - method, parameter, return, dan void
-7. `MateriArrayListDanTryCatch.java` - ArrayList dan try-catch
-8. `MateriKonversiDanCasting.java` - casting dan konversi tipe data
-9. `MateriOOPMahasiswa.java` - class, object, constructor, dan access modifier
+Snippet dibagi menjadi 2 kategori:
 
-## Menjalankan
+* 🔹 **Basic Syntax** → struktur dasar Java yang masih kosong dan fleksibel.
+* 📦 **Template** → blok kode yang sudah diisi dan siap dimodifikasi.
 
-Dari folder utama project (`PBO`), kompilasi dan jalankan salah satu file:
+## 📁 Struktur Snippet
 
-```powershell
-javac -d . belajar\MateriPrintDanVariabel.java
-java belajar.MateriPrintDanVariabel
+### 🔹 Basic Syntax
+
+Basic Syntax digunakan ketika ingin menulis kode dari struktur dasarnya sendiri.
+
+| Prefix        | Kegunaan                   |
+| ------------- | -------------------------- |
+| `spvm`        | Main method                |
+| `sout`        | `System.out.print()`       |
+| `soutln`      | `System.out.println()`     |
+| `scanner`     | Membuat Scanner            |
+| `inputstr`    | Input String               |
+| `inputint`    | Input integer              |
+| `inputdouble` | Input double               |
+| `ifelse`      | If + else                  |
+| `ifelif`      | If + else if + else        |
+| `nestedif`    | Nested if                  |
+| `switch`      | Switch case                |
+| `fori`        | For loop dengan index      |
+| `forarray`    | For loop untuk array       |
+| `foreach`     | Enhanced for loop          |
+| `whileloop`   | While loop                 |
+| `dowhile`     | Do-while loop              |
+| `array`       | Deklarasi array            |
+| `arraylist`   | Deklarasi ArrayList        |
+| `method`      | Method dengan return value |
+| `methodvoid`  | Void method                |
+| `class`       | Membuat class              |
+| `constructor` | Membuat constructor        |
+| `trycatch`    | Try-catch                  |
+
+> Prefix pada kategori Basic dibuat singkat supaya cepat diketik saat coding.
+
+---
+
+### 📦 Ready-to-Use Template
+
+Template digunakan ketika ingin langsung mendapatkan **blok kode yang sudah memiliki contoh alur**.
+
+| Prefix          | Kegunaan                          |
+| --------------- | --------------------------------- |
+| `tplprogram`    | Template program Java dasar       |
+| `tplinput`      | Input String, integer, dan double |
+| `tplinputmulti` | Input data mahasiswa              |
+| `tplmenu`       | Menu switch siap pakai            |
+| `tplarray`      | Input array dari user             |
+| `tplsum`        | Menghitung total array            |
+| `tplavg`        | Menghitung rata-rata array        |
+| `tplmaxmin`     | Mencari nilai maksimum & minimum  |
+| `tplcalc`       | Kalkulator sederhana              |
+
+> Semua Template menggunakan awalan `tpl` agar mudah dibedakan dari Basic Syntax.
+
+---
+
+## 🚀 Cara Menggunakan
+
+1. Buka file Java (`.java`) di VS Code.
+2. Ketik prefix snippet.
+3. Tekan `Ctrl + Space`.
+4. Pilih snippet yang diinginkan.
+5. Tekan `Enter`.
+6. Gunakan `Tab` untuk berpindah antar placeholder.
+
+### Contoh Basic Syntax
+
+Ketik:
+
+```text
+ifelse
 ```
 
-Untuk mengompilasi semua contoh:
+Kemudian:
 
-```powershell
-javac -d . belajar\*.java
+```text
+Ctrl + Space → Enter
 ```
 
-Jalankan contoh lain dengan pola yang sama, misalnya:
+Hasil:
 
-```powershell
-java belajar.MateriPercabangan
+```java
+if (kondisi) {
+    // kode
+} else {
+    // kode
+}
 ```
 
-File `.class` hasil kompilasi tidak perlu disimpan ke repository dan dapat dihapus dengan:
+---
 
-```powershell
-Remove-Item belajar\*.class
+### Contoh Template
+
+Ketik:
+
+```text
+tplinput
 ```
+
+Kemudian pilih snippet.
+
+Hasilnya akan berupa blok input yang sudah disiapkan:
+
+```java
+Scanner input = new Scanner(System.in);
+
+System.out.print("Masukkan nama: ");
+String nama = input.nextLine();
+
+System.out.print("Masukkan umur: ");
+int umur = input.nextInt();
+
+System.out.print("Masukkan nilai: ");
+double nilai = input.nextDouble();
+```
+
+Tinggal ubah nama variabel, pesan input, atau tipe data sesuai kebutuhan.
+
+---
+
+## 🧠 Perbedaan Basic vs Template
+
+| Basic Syntax               | Template                    |
+| -------------------------- | --------------------------- |
+| Struktur dasar             | Blok kode siap pakai        |
+| Lebih fleksibel            | Lebih cepat                 |
+| Cocok untuk belajar syntax | Cocok untuk tugas/praktikum |
+| Placeholder lebih banyak   | Contoh kode sudah tersedia  |
+| Awalan normal              | Awalan `tpl`                |
+
+### Contoh
+
+**Basic:**
+
+```text
+fori
+```
+
+Memberikan struktur loop:
+
+```java
+for (int i = 0; i < jumlah; i++) {
+    // kode
+}
+```
+
+**Template:**
+
+```text
+tplarray
+```
+
+Memberikan satu blok lengkap untuk:
+
+```text
+input jumlah data
+        ↓
+membuat array
+        ↓
+input setiap data
+        ↓
+menampilkan data
+```
+
+---
+
+## 📦 Total Snippet
+
+**32 Java Snippets**
+
+* 🔹 23 Basic Syntax
+* 📦 9 Template
+
+---
+
+## 🛠️ File
+
+```text
+java.json
+README.md
+```
+
+`java.json` berisi seluruh snippet yang digunakan oleh Java Kuliah Pack.
+
+---
+
+## 🎓 Tujuan
+
+Java Kuliah Pack dibuat supaya proses coding Java di VS Code menjadi lebih cepat tanpa menghilangkan pemahaman terhadap syntax dasar.
+
+**Basic Syntax → memahami dan menyusun kode**
+
+**Template → mempercepat pengerjaan kode**
+
+---
+
+## 👨‍💻 Usage
+
+Cocok digunakan untuk:
+
+* Praktikum Java
+* Tugas kuliah
+* Latihan algoritma
+* Latihan Array
+* Latihan OOP
+* Program sederhana berbasis console
+
+---
+
+**Java Kuliah Pack**
+*Basic syntax when you want to learn. Templates when you want to build faster.*
