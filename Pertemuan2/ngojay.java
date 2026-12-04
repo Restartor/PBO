@@ -1,26 +1,24 @@
-package Pertemuaan 2;
+package Pertemuan2;
+
 import java.util.Scanner;
      
-public class ngojay 3;
+public class ngojay {
 
-public static void main(string[] agrs){
-    double luas, alas, segtiga;
-    scanner input = new scanner(system.in);
-    alas = input.nextDouble();
-    System.out.println;
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        double luas, alas, segitiga;
     
-        System.out.println("MASUKKAN ALAS : ");
+        System.out.print("MASUKKAN ALAS : ");
         alas = input.nextDouble();
 
-        System.out.println("masukkan segitiga : ");
+        System.out.print("MASUKKAN TINGGI SEGITIGA : ");
         segitiga = input.nextDouble();
 
         luas = 0.5 * alas * segitiga;
 
         System.out.println("HASIL : " + luas);
-
-
-
+        input.close();
+    }
 }
 
     
