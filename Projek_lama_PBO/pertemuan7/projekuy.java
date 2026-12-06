@@ -1,4 +1,4 @@
-
+package Projek_lama_PBO.pertemuan7;
 
 import java.util.Scanner;
 
@@ -31,32 +31,6 @@ class Game {
 
     public String getStatus() {
         return status;
-    }
-
-    public String getJenisGame() {
-        return "Game umum";
-    }
-}
-
-// hierarchical inheritance: beberapa subclass mewarisi Game
-class ConsoleGame extends Game {
-    @Override
-    public String getJenisGame() {
-        return "Console";
-    }
-}
-
-class PCGame extends Game {
-    @Override
-    public String getJenisGame() {
-        return "PC";
-    }
-}
-
-class MobileGame extends Game {
-    @Override
-    public String getJenisGame() {
-        return "Mobile";
     }
 }
 
@@ -97,7 +71,6 @@ public class projekuy {
         } else {
             for (int i = 0; i < jumlah; i++) {
                 System.out.println("game ke-" + (i + 1));
-                System.out.println("jenis: " + daftarGame[i].getJenisGame());
                 System.out.println("judul: " + daftarGame[i].getJudul());
                 System.out.println("device: " + daftarGame[i].getDevice());
                 System.out.println("status: " + daftarGame[i].getStatus());
@@ -109,26 +82,6 @@ public class projekuy {
     // perubahan status dilakukan pada objek yang sama
     public static void ubahStatus(Game game, String statusBaru) {
         game.setStatus(statusBaru);
-    }
-
-    // memilih subclass Game (hierarchical inheritance)
-    public static Game buatGame(Scanner input) {
-        System.out.println("jenis game: 1. console  2. PC  3. mobile");
-        System.out.print("pilihan jenis: ");
-        int jenis = input.nextInt();
-        input.nextLine();
-
-        switch (jenis) {
-            case 1:
-                return new ConsoleGame();
-            case 2:
-                return new PCGame();
-            case 3:
-                return new MobileGame();
-            default:
-                System.out.println("jenis tidak valid, menggunakan game umum");
-                return new Game();
-        }
     }
 
     public static void main(String[] args) {
@@ -155,7 +108,7 @@ public class projekuy {
                     if (jumlahGame < 10) {
 
                         // membuat objek baru
-                        Game game = buatGame(input);
+                        Game game = new Game();
 
                         // memanggil method tambahGame
                         tambahGame(game, input);
