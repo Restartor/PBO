@@ -1,4 +1,4 @@
-package pert7setengah;
+package Projek_lama_PBO.pert7setengah;
 import java.util.Scanner;
 
 class Game {

@@ -1,4 +1,4 @@
-
+package Projek_lama_PBO.pertemuan5;
 import java.util.Scanner;
 
 class Game {

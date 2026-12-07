@@ -1,4 +1,4 @@
-package SoalQuiz1;
+package SoalQuiz1_UTS;
 /* buat class buku dgn atribut judul,penlus,tahun terbis
 buat konstruktor
 buat method tampilkaninfo
